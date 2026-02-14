@@ -1,0 +1,44 @@
+
+#   A static Spotify Web UI Clone built using HTML5 and CSS3.
+
+#   This project replicates the basic layout and design of Spotify’s web interface for learning and practice purposes.
+
+# 📌 Project Overview
+
+This project focuses on:
+
+Structuring a complex layout using HTML
+
+Styling using CSS (Flexbox)
+
+Creating sections like:
+
+Navbar
+
+Sidebar (Library Section)
+
+Trending Songs
+
+Popular Artists
+
+Albums & Singles
+
+Radio
+
+Featured Charts
+
+Footer
+
+It is purely a front-end static design project.
+
+# 🛠️ Technologies Used
+
+HTML5
+
+CSS3
+
+Flexbox
+
+Bootstrap Icons (CDN)
+
+
